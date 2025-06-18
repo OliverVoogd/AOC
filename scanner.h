@@ -54,6 +54,9 @@ public:
     void consumeWhitespace();
 
     void applyWithDelim(const char &delim, std::function<void(ScanSequence &)> apply);
+
+    // template <typename T>
+    // std::vector<std::vector<T>> scanGrid(std::function<T(const char &c)> parseCell);
 };
 
 bool ScanSequence::isAtEnd()
@@ -217,5 +220,10 @@ void ScanSequence::applyWithDelim(const char &delim, std::function<void(ScanSequ
             return;
     }
 }
+
+// template <typename T>
+// std::vector<std::vector<T>> ScanSequence::scanGrid(std::function<T(const char &c)> parseCell)
+// {
+// }
 
 #endif

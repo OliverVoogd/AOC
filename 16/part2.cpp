@@ -372,6 +372,9 @@ public:
             // DFSAllPathsAux handles resetting cells once it's finished
         }
 
+        // TODO: is there a way that we can remove this cell (and all next adj cells) from the maze if we know
+        // that there is definitely no path through from here?
+
         // printf("Resetting cell {%d, %d}\n", pos.x, pos.y);
         // before we leave this cell (to backtrack up a level), unexplore it
         at(pos) = temp;
