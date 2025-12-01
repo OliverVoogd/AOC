@@ -7,7 +7,7 @@
 #include <stdint.h>
 #include <numeric>
 
-#include "../scanner.h"
+#include "../../scanner.h"
 
 #define DEBUG_PRINT
 

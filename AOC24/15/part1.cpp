@@ -2,7 +2,7 @@
 #include <vector>
 #include <string>
 
-#include "../scanner.h"
+#include "../../scanner.h"
 
 // #define DEBUG_PRINT_TURNS
 
